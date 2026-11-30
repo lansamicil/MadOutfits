@@ -5,5 +5,5 @@ Content-Type: application/json
 {
   "nome": "Cliente Teste",
   "email": "teste@madoutfits.com",
-  "senha": "123456"
+  "senha": "12345678"
 }
