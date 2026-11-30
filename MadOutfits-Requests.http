@@ -1,0 +1,57 @@
+### Health check / listar categorias
+GET http://localhost:8080/categorias
+Accept: application/json
+
+### Criar cliente (senha aceita na entrada e omitida nas respostas)
+POST http://localhost:8080/clientes
+Content-Type: application/json
+
+{
+  "nome": "Cliente Teste",
+  "email": "cliente@exemplo.com",
+  "senha": "SenhaForte123"
+}
+
+### Criar categoria
+POST http://localhost:8080/categorias
+Content-Type: application/json
+
+{ "nome": "Roupas" }
+
+### Criar subcategoria (substitua 1 pelo ID real da categoria)
+POST http://localhost:8080/subcategorias
+Content-Type: application/json
+
+{ "nome": "Camisetas", "categoria": { "idCategoria": 1 } }
+
+### Criar produto (substitua 1 pelo ID real da subcategoria)
+POST http://localhost:8080/produtos
+Content-Type: application/json
+
+{
+  "nome": "Camiseta MadOutfits",
+  "descricao": "Camiseta de algodao",
+  "preco": 59.90,
+  "subCategoria": { "idSubCategoria": 1 }
+}
+
+### Criar tamanho/estoque (substitua 1 pelo ID real do produto)
+POST http://localhost:8080/tamanhos-produto
+Content-Type: application/json
+
+{ "tamanho": "M", "estoque": 20, "produto": { "idProduto": 1 } }
+
+### Buscar produto por ID
+GET http://localhost:8080/produtos/1
+Accept: application/json
+
+### Atualizar produto (PUT substitui os dados do recurso; informe todos os campos obrigatorios)
+PUT http://localhost:8080/produtos/1
+Content-Type: application/json
+
+{
+  "nome": "Camiseta MadOutfits Atualizada",
+  "descricao": "Camiseta de algodao",
+  "preco": 64.90,
+  "subCategoria": { "idSubCategoria": 1 }
+}
