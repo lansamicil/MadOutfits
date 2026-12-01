@@ -1,6 +1,7 @@
 O MadOutfits é um projeto de uma loja virtual de roupas desenvolvido em Java com Spring Boot e integrado a um banco de dados MySQL. O objetivo é gerenciar informações de clientes, produtos, categorias, endereços, pedidos e pagamentos. O projeto foi desenvolvido para aplicar conceitos de programação orientada a objetos.
 
-
+# Integrantes
+Arthur Rodrigues Cavalcanti
 
 # MadOutfits — Backend
 
