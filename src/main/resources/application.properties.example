@@ -3,7 +3,9 @@ spring.application.name=backend
 
 spring.datasource.url=jdbc:mysql://localhost:3306/madoutfits
 spring.datasource.username=root
-spring.datasource.password=SUA_SENHA_AQUI
+
+#informe a senha local do MySQL, coloquei o "SUA_SENHA_AQUI" so pra ilustrar
+spring.datasource.password=SUA_SENHA_AQUI 
 spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
 
 
